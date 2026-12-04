@@ -1,0 +1,63 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2127 >>
+stream
+BT
+/F2 18 Tf 1 0 0 1 54 745 Tm (ABHUDAYA WATHAR) Tj
+/F1 11 Tf 1 0 0 1 54 725 Tm (B.Tech AI & ML Student | Aspiring Web Developer) Tj
+/F1 9.5 Tf 1 0 0 1 54 708 Tm (Email: abhudayawathar115@gmail.com  |  Phone: 8310219591) Tj
+/F1 9.5 Tf 1 0 0 1 54 694 Tm (GitHub: https://github.com/abhudayawathar115-netizen) Tj
+/F2 12 Tf 1 0 0 1 54 664 Tm (ABOUT) Tj
+/F1 10 Tf 1 0 0 1 54 646 Tm (I am an Artificial Intelligence and Machine Learning student interested in software) Tj
+/F1 10 Tf 1 0 0 1 54 632 Tm (development, web technologies and building practical projects. I enjoy learning new) Tj
+/F1 10 Tf 1 0 0 1 54 618 Tm (technologies, solving problems and improving my development skills. Currently) Tj
+/F1 10 Tf 1 0 0 1 54 604 Tm (exploring opportunities to grow as a web developer.) Tj
+/F2 12 Tf 1 0 0 1 54 572 Tm (EDUCATION) Tj
+/F2 10.5 Tf 1 0 0 1 54 554 Tm (B.Tech in Artificial Intelligence and Machine Learning) Tj
+/F1 10 Tf 1 0 0 1 54 540 Tm (REVA University, Bengaluru  |  Expected Graduation: 2029) Tj
+/F2 12 Tf 1 0 0 1 54 508 Tm (TECHNICAL SKILLS) Tj
+/F1 10 Tf 1 0 0 1 54 490 Tm (Programming: C, Python, Basic AI and Machine Learning concepts) Tj
+/F1 10 Tf 1 0 0 1 54 476 Tm (Web Development: HTML, CSS, JavaScript, React) Tj
+/F1 10 Tf 1 0 0 1 54 462 Tm (Database: MySQL, Supabase) Tj
+/F1 10 Tf 1 0 0 1 54 448 Tm (Tools: Git and GitHub) Tj
+/F2 12 Tf 1 0 0 1 54 416 Tm (PROJECTS) Tj
+/F2 10.5 Tf 1 0 0 1 54 398 Tm (1. AI Campus Assistant \(Concept\)) Tj
+/F1 9.5 Tf 1 0 0 1 54 384 Tm (A campus-focused assistant concept designed to help students access class schedules,) Tj
+/F1 9.5 Tf 1 0 0 1 54 371 Tm (assignment information, announcements and campus issue reporting.) Tj
+/F2 10.5 Tf 1 0 0 1 54 345 Tm (2. Weather Report App \(Python\)) Tj
+/F1 9.5 Tf 1 0 0 1 54 331 Tm (A Python project for retrieving, processing and displaying weather information for) Tj
+/F1 9.5 Tf 1 0 0 1 54 318 Tm (selected cities.) Tj
+/F2 10.5 Tf 1 0 0 1 54 292 Tm (3. IoT-Based Smart Security Gate System \(Academic Concept\)) Tj
+/F1 9.5 Tf 1 0 0 1 54 278 Tm (An academic project concept focused on access control and allowing authorized entry.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002429 00000 n 
+0000002499 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2574
+%%EOF
